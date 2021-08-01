@@ -4,9 +4,9 @@
 
 | 시기      | 문제                                                | 구연수                                                       | 김성원 | 류별리 | 유혜민 |
 | --------- | --------------------------------------------------- | ------------------------------------------------------------ | ------ | ------ | ------ |
-| 7월 4주차 |                                                     |                                                              |        |        |        |
-| 7월 5주차 | [백준 2733번](https://www.acmicpc.net/problem/2733) | [구연수 풀이](https://github.com/KOO-YS/solved/blob/e52043c00702987028869b4039af1c42e97e4a35/baekjoon/Baekjoon_2733.md) |        |        |        |
-|           |                                                     |                                                              |        |        |        |
+| 7월 4주차 | [백준 11000번](https://www.acmicpc.net/problem/11000)|[구연수 풀이](https://github.com/KOO-YS/solved/blob/master/baekjoon/Baekjoon_11000.md)|        |        |        |
+| 7월 5주차 | [백준 2733번](https://www.acmicpc.net/problem/2733) | [구연수 풀이](https://github.com/KOO-YS/solved/blob/master/baekjoon/Baekjoon_2733.md) |        |        |        |
+| 8월 1주차| [백준 3190번](https://www.acmicpc.net/problem/3190)|                                                              |        |        |        |
 |           |                                                     |                                                              |        |        |        |
 |           |                                                     |                                                              |        |        |        |
 |           |                                                     |                                                              |        |        |        |
