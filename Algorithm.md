@@ -16,7 +16,7 @@ Rules
 | --------- | --------------------------------------------------- | ------------------------------------------------------------ | ------ | ------ | ------ |
 | 7월 4주차 | [백준 11000번](https://www.acmicpc.net/problem/11000)|[구연수 풀이](https://github.com/KOO-YS/solved/blob/master/baekjoon/Baekjoon_11000.md)|        |        |[유혜민 풀이](https://github.com/yuhyeminn/algorithm-training/blob/master/baekjoon/src/baekjoon/queue/Queue_11000.java)        |
 | 7월 5주차 | [백준 2733번](https://www.acmicpc.net/problem/2733) | [구연수 풀이](https://github.com/KOO-YS/solved/blob/master/baekjoon/Baekjoon_2733.md) |        |        |[유혜민 풀이](https://github.com/yuhyeminn/algorithm-training/blob/master/baekjoon/src/baekjoon/stack/Stack_2733.java)        |
-| 8월 1주차| [백준 3190번](https://www.acmicpc.net/problem/3190)|                                                              |        |        |        |
+| 8월 1주차| [백준 3190번](https://www.acmicpc.net/problem/3190)|[구연수 풀이](https://github.com/KOO-YS/solved/blob/master/baekjoon/Baekjoon_3190.md) |        |        |        |
 |           |                                                     |                                                              |        |        |        |
 |           |                                                     |                                                              |        |        |        |
 |           |                                                     |                                                              |        |        |        |
